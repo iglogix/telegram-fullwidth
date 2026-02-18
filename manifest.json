@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Telegram Full Width",
+  "version": "1.1",
+  "description": "Removes width constraints on Telegram Web for full-width layout",
+  "content_scripts": [
+    {
+      "matches": ["https://web.telegram.org/*"],
+      "css": ["fullwidth.css"],
+      "js":  ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

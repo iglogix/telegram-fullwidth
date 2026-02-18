@@ -1,0 +1,64 @@
+/* Telegram Full Width Extension */
+
+/* Expand button */
+.message-content { position: relative !important; }
+
+.tg-expand-btn {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  background: rgba(0, 0, 0, 0.35);
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 13px;
+  line-height: 20px;
+  text-align: center;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.15s;
+  z-index: 100;
+}
+
+.Message:hover .tg-expand-btn,
+.Message.tg-expanded .tg-expand-btn {
+  opacity: 1;
+}
+
+/* Expanded message */
+.Message.tg-expanded { width: 100% !important; max-width: none !important; }
+
+.Message.tg-expanded .message-content,
+.Message.tg-expanded .message-content-wrapper,
+.Message.tg-expanded .text-content,
+.Message.tg-expanded .message-text,
+.Message.tg-expanded pre,
+.Message.tg-expanded code {
+  max-width: none !important;
+  width: 100% !important;
+  overflow: visible !important;
+  white-space: pre-wrap !important;
+}
+
+/* Middle column expansion */
+.mask-image-disabled {
+  flex: 1 1 auto !important;
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: none !important;
+}
+
+.messages-layout,
+.messages-layout > .Transition,
+.messages-layout > .Transition > .Transition_slide,
+.MessageList,
+.messages-container,
+.middle-column-footer,
+.Composer,
+.composer-wrapper {
+  width: 100% !important;
+  max-width: none !important;
+}
